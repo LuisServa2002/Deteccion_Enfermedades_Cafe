@@ -1,0 +1,8 @@
+clase,dataset,entrenamiento,validacion,prueba,Total
+sana,Saposoa,350,75,74,499
+sana,BRACOL,191,41,40,272
+roya,Saposoa,350,75,74,499
+roya,BRACOL,371,80,79,530
+ojo_de_gallo,Saposoa,350,75,75,500
+cercospora,BRACOL,103,22,22,147
+Total,,1715,368,364,2447

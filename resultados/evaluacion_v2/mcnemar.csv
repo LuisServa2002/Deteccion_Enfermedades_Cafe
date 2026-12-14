@@ -1,0 +1,6 @@
+semilla,solo_cnn_acierta,solo_hibrido_acierta,desacuerdos,p_valor,diferencia_significativa
+0,7,3,10,0.3438,False
+1,5,3,8,0.7266,False
+2,14,3,17,0.0127,True
+3,6,5,11,1.0,False
+4,7,4,11,0.5488,False

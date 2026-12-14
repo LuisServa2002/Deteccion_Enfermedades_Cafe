@@ -1,0 +1,11 @@
+modelo,semilla,mejor_epoca,epocas,f1_macro_val,exactitud_val
+cnn_base,0,16,26,0.9611,0.9837
+cnn_base,1,16,26,0.973,0.9891
+cnn_base,2,27,30,0.9606,0.981
+cnn_base,3,29,30,0.9674,0.9837
+cnn_base,4,20,30,0.9674,0.9837
+hibrido,0,15,25,0.9554,0.9755
+hibrido,1,22,30,0.9534,0.9783
+hibrido,2,3,13,0.9157,0.9402
+hibrido,3,20,30,0.9408,0.9647
+hibrido,4,6,16,0.9395,0.9674

@@ -1,0 +1,5 @@
+,f1_sana,f1_sana,f1_roya,f1_roya,f1_ojo_de_gallo,f1_ojo_de_gallo,f1_cercospora,f1_cercospora
+,mean,std,mean,std,mean,std,mean,std
+modelo,,,,,,,,
+cnn_base,0.9922,0.0019,0.977,0.0048,1.0,0.0,0.8718,0.0167
+hibrido,0.987,0.0043,0.9646,0.0087,0.996,0.0089,0.8201,0.0579

@@ -1,0 +1,8 @@
+prueba,exactitud_balanceada_antes,exactitud_balanceada_despues,diferencia
+A. Dataset de origen con el color del fondo,0.987,0.709,-0.278
+B. Dataset de origen con ResNet50,1.0,0.99,-0.01
+C1. Sana/roya: entreno Saposoa -> valido Saposoa,0.98,0.947,-0.033
+C2. Sana/roya: entreno Saposoa -> valido BRACOL,0.552,0.802,0.25
+C3. Sana/roya: entreno BRACOL -> valido BRACOL,0.931,0.913,-0.018
+C4. Sana/roya: entreno BRACOL -> valido Saposoa,0.573,0.84,0.267
+C5. Sana/roya: entreno ambos -> valido ambos,0.957,0.947,-0.01

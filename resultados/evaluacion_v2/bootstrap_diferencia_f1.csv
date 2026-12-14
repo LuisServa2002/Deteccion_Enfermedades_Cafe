@@ -1,0 +1,7 @@
+comparacion,diferencia,ic95_inferior,ic95_superior,incluye_cero
+semilla 0,0.0139,-0.0226,0.0528,True
+semilla 1,0.0008,-0.0315,0.033,True
+semilla 2,0.055,0.0129,0.0991,False
+semilla 3,0.0053,-0.0317,0.0474,True
+semilla 4,0.0164,-0.0166,0.0549,True
+promedio de 5 semillas,0.0183,-0.0035,0.0416,True

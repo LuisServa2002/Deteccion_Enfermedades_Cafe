@@ -1,0 +1,7 @@
+,,exactitud_todas_las_clases,exactitud_todas_las_clases,acierto_sana,acierto_sana,acierto_roya,acierto_roya,exactitud_balanceada_sana_roya,exactitud_balanceada_sana_roya
+,,mean,std,mean,std,mean,std,mean,std
+modelo,dataset,,,,,,,,
+cnn_base,Saposoa,0.991,0.0045,1.0,0.0,0.973,0.0135,0.9865,0.0068
+cnn_base,BRACOL,0.9631,0.0059,1.0,0.0,0.9722,0.0139,0.9861,0.0069
+hibrido,Saposoa,0.9874,0.0067,1.0,0.0,0.9649,0.0154,0.9824,0.0077
+hibrido,BRACOL,0.939,0.0192,0.99,0.0137,0.9291,0.0262,0.9596,0.0145
